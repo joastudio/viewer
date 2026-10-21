@@ -9,7 +9,7 @@ const features = [
   {
     number: "01",
     title: "내 파일을 그대로",
-    body: "이미지 폴더와 ZIP·CBZ, RAR·CBR, 7z·CB7, TXT를 직접 고른 폴더에서만 엽니다. 책장 폴더는 여러 개 등록해 두고 오갈 수 있습니다.",
+    body: "이미지 폴더와 ZIP·CBZ, RAR·CBR, 7z·CB7, PDF, TXT를 직접 고른 폴더에서만 엽니다. 책장 폴더는 여러 개 등록해 두고 오갈 수 있습니다.",
   },
   {
     number: "02",
@@ -28,7 +28,7 @@ const features = [
   },
 ];
 
-const formats = ["폴더", "ZIP · CBZ", "RAR · CBR", "7z · CB7", "TXT"];
+const formats = ["폴더", "ZIP · CBZ", "RAR · CBR", "7z · CB7", "PDF", "TXT"];
 
 const screens = [
   {

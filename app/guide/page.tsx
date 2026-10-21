@@ -236,7 +236,7 @@ export default function GuidePage() {
                 무시됩니다. 다른 형식이나 압축을 푼 폴더에서는 미리 지워 주세요.
               </li>
               <li>페이지 이미지는 JPG, PNG, WebP, GIF를 사용합니다.</li>
-              <li>암호가 걸린 압축파일은 지원하지 않으며, 손상된 압축파일은 열리지 않을 수 있습니다.</li>
+              <li>암호가 걸린 ZIP·CBZ, 7z·CB7은 열 때 암호를 입력합니다. 암호가 걸린 RAR·CBR은 지원하지 않으며, 손상된 압축파일은 열리지 않을 수 있습니다.</li>
             </ul>
           </section>
         </article>

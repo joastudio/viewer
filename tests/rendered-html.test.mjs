@@ -75,6 +75,12 @@ test("공개 가이드와 개인정보 처리방침, 지원 페이지를 생성�
   assert.match(privacy, /책장과 책 정보/);
   assert.match(support, /viewer\/issues\/new/);
   assert.match(support, /개인정보를 적지/);
+  // PDF(앱 1.3.0)와 암호 ZIP·7z 입력(앱 1.0.1)을 지원한다. RAR·PDF 암호는 열지 못한다.
+  assert.doesNotMatch(support, /PDF와 EPUB은 지원하지 않습니다/);
+  assert.doesNotMatch(support, /암호가 걸린 압축 파일은 지원하지 않으며/);
+  assert.doesNotMatch(guide, /암호가 걸린 압축파일은 지원하지 않으며/);
+  assert.match(support, /7z·CB7, PDF, TXT를 지원합니다/);
+  assert.match(support, /기능 제안/);
   // Play Data Safety 의 데이터 삭제 URL 요건: 앱 이름, 삭제 단계, 보관 기간이
   // 모두 이 페이지에 있어야 한다.
   assert.match(support, /데이터 삭제 요청/);

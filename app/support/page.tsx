@@ -22,7 +22,12 @@ const faqs = [
   {
     question: "어떤 파일을 지원하나요?",
     answer:
-      "이미지 폴더(JPG·PNG·WebP·GIF), ZIP·CBZ, RAR·CBR, 7z·CB7, TXT를 지원합니다. PDF와 EPUB은 지원하지 않습니다. 암호가 걸린 압축 파일은 지원하지 않으며, 손상된 압축 파일은 열리지 않을 수 있습니다.",
+      "이미지 폴더(JPG·PNG·WebP·GIF), ZIP·CBZ, RAR·CBR, 7z·CB7, PDF, TXT를 지원합니다. EPUB은 지원하지 않습니다. 암호가 걸린 ZIP·7z는 암호를 입력해 열 수 있고, 암호가 걸린 RAR과 PDF는 열 수 없습니다. 손상된 파일은 열리지 않을 수 있습니다.",
+  },
+  {
+    question: "원하는 기능을 제안할 수 있나요?",
+    answer:
+      "네. 오류 제보와 같은 GitHub 페이지에 원하는 기능과 쓰려는 상황을 적어 주세요. 여러 분이 요청한 기능부터 검토합니다.",
   },
   {
     question: "읽어주기나 음성 명령은 어디에서 켜나요?",
@@ -62,7 +67,7 @@ export default function SupportPage() {
             target="_blank"
             rel="noreferrer"
           >
-            GitHub에서 오류 제보
+            GitHub에서 오류 제보·기능 제안
           </a>
         </aside>
 
