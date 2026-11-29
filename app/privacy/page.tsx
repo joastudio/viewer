@@ -6,7 +6,7 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export const metadata: Metadata = {
   title: "개인정보 처리방침",
   description:
-    "좋아뷰어의 데이터 저장, 선택 기능, 광고와 결제, 오류 보고 처리 안내입니다.",
+    "좋아뷰어의 데이터 저장, 선택 기능, 오류 보고 처리 안내입니다.",
 };
 
 export const dynamic = "force-static";
@@ -26,7 +26,7 @@ export default function PrivacyPage() {
     <main className="page-main">
       <SiteHeader />
       <header className="page-hero shell">
-        <p className="eyebrow">시행일 2026년 9월 9일</p>
+        <p className="eyebrow">시행일 2026년 11월 13일</p>
         <h1>개인정보 처리방침</h1>
         <p>
           좋아뷰어는 사용자가 직접 선택한 로컬 문서를 열람하는 Android
@@ -55,15 +55,14 @@ export default function PrivacyPage() {
           <section id="local">
             <h2>1. 기기에 저장하는 정보</h2>
             <ul>
-              <li>사용자가 선택한 책장·백업 폴더의 접근 권한 정보(SAF URI)</li>
+              <li>사용자가 직접 연 책 파일의 읽기 권한과 선택한 책장·백업 폴더의 접근 권한 정보(SAF URI)</li>
               <li>독서 위치, 최근 기록, 북마크, 평가, 상태, 메모, 태그</li>
               <li>화면·뷰어·읽어주기(TTS)·백업 설정</li>
-              <li>Google Play에서 마지막으로 확인한 광고 제거 구매 여부</li>
             </ul>
             <p>
               이 정보는 기본적으로 앱의 로컬 저장소에 보관됩니다. Android
               시스템 백업이 켜져 있으면 일반 설정과 앱 데이터 일부가 사용자의
-              Android 백업에 포함될 수 있습니다. 새 기기로 복원한 경우 폴더
+              Android 백업에 포함될 수 있습니다. 새 기기로 복원한 경우 파일·폴더
               접근 권한은 다시 허용해야 합니다.
             </p>
           </section>
@@ -109,17 +108,8 @@ export default function PrivacyPage() {
           <section id="ads">
             <h2>3. 광고와 결제</h2>
             <p>
-              무료 버전의 광고가 활성화된 경우 Google Mobile Ads SDK와 User
-              Messaging Platform이 동의 상태, 광고 식별자, 기기 정보, 광고
-              상호작용 및 진단 정보를 처리할 수 있습니다. 지역에 따라 동의
-              또는 개인정보 선택 화면이 먼저 표시됩니다. 사용자는 동의하지
-              않아도 핵심 열람 기능을 사용할 수 있습니다.
-            </p>
-            <p>
-              광고 제거 구매는 Google Play가 처리합니다. 앱은 상품·구매
-              상태와 구매 토큰을 Google Play Billing을 통해 확인하고, 기기에는
-              마지막으로 검증한 광고 제거 여부만 저장합니다. 결제 수단 정보는
-              앱이 직접 수집하거나 저장하지 않습니다.
+              좋아뷰어는 광고와 인앱 결제를 제공하지 않습니다. 광고 식별자와
+              구매 토큰을 수집하거나 전송하지 않습니다.
             </p>
           </section>
 
@@ -150,8 +140,6 @@ export default function PrivacyPage() {
           <section id="third-party">
             <h2>5. 제3자 서비스</h2>
             <ul>
-              <li>Google Play Billing</li>
-              <li>Google Mobile Ads 및 User Messaging Platform</li>
               <li>Firebase Crashlytics(오류 보고를 켠 경우)</li>
               <li>
                 Google Drive 및 Google 계정 인증(사용자가 Drive 백업을 선택한
@@ -160,7 +148,7 @@ export default function PrivacyPage() {
               <li>
                 MangaDex 검색 API(사용자가 온라인 정보 가져오기를 켠 경우)
               </li>
-              <li>사용자가 선택한 폴더를 제공하는 앱(Android DocumentsProvider)</li>
+              <li>사용자가 선택한 파일·폴더를 제공하는 앱(Android DocumentsProvider)</li>
               <li>기기에 설치된 TTS 엔진</li>
             </ul>
             <p>각 서비스의 데이터 처리에는 해당 제공자의 정책이 함께 적용됩니다.</p>
@@ -171,8 +159,7 @@ export default function PrivacyPage() {
             <p>
               앱 삭제 또는 Android 설정의 앱 데이터 삭제로 로컬 데이터를
               제거할 수 있습니다. Drive와 직접 고른 폴더에 만든 백업 파일은
-              사용자가 해당 저장소에서 직접 삭제해야 합니다. Google Play 구매 기록은
-              Google의 법적·회계 정책에 따라 관리됩니다.
+              사용자가 해당 저장소에서 직접 삭제해야 합니다.
             </p>
           </section>
 

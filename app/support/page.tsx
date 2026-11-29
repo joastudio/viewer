@@ -136,16 +136,8 @@ export default function SupportPage() {
             삭제됩니다. 앱 설정에서 전송을 끌 수 있습니다.
           </li>
           <li>
-            <strong>광고 ID</strong>: 광고 표시에 사용됩니다. Android 설정 →
-            개인정보 보호 → 광고에서 언제든 재설정하거나 삭제할 수 있습니다.
-          </li>
-          <li>
             <strong>독서 기록·책장·설정</strong>: 기기에만 저장되며 전송하지
             않습니다. 위 1번 방법으로 삭제할 수 있습니다.
-          </li>
-          <li>
-            <strong>구매 기록</strong>: Google Play가 보관하며 Google의
-            법적·회계 정책을 따릅니다.
           </li>
         </ul>
       </section>

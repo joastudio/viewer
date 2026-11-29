@@ -59,8 +59,10 @@ test("공개 가이드와 개인정보 처리방침, 지원 페이지를 생성�
   assert.doesNotMatch(guide, /온라인에서 가져온 표지/);
   assert.doesNotMatch(guide, /다시\s+압축파일 안에 쓰지는 않습니다/);
   assert.match(privacy, /개인정보 처리방침/);
-  assert.match(privacy, /시행일 2026년 9월 9일/);
-  assert.match(privacy, /Google Mobile Ads SDK/);
+  assert.match(privacy, /시행일 2026년 11월 13일/);
+  assert.match(privacy, /광고와 인앱 결제를 제공하지 않습니다/);
+  assert.doesNotMatch(privacy, /Google Mobile Ads|Google Play Billing|User Messaging Platform/);
+  assert.doesNotMatch(support, /광고 ID|구매 기록/);
   // 앱이 실제로 전송하는 항목은 공개 방침에 반드시 남아 있어야 한다.
   // Play Data Safety 선언과 어긋나면 정책 위반이므로 회귀를 테스트로 막는다.
   assert.match(privacy, /Firebase Crashlytics/);
