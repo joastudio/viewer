@@ -67,7 +67,13 @@ test("공개 가이드와 개인정보 처리방침, 지원 페이지를 생성�
   // Play Data Safety 선언과 어긋나면 정책 위반이므로 회귀를 테스트로 막는다.
   assert.match(privacy, /Firebase Crashlytics/);
   assert.match(privacy, /오류 보고/);
-  assert.match(privacy, /MangaDex/);
+  // 1.16.0부터 MangaDex 검색을 지우고 브라우저 검색 바로가기로 바꿨다(앱 커밋 562d577e, ADR-0024 §7).
+  // 앱이 책 제목을 직접 보내지 않으므로 공개 방침과 가이드에도 남기지 않는다.
+  assert.doesNotMatch(privacy, /MangaDex|온라인 정보 가져오기/);
+  assert.doesNotMatch(guide, /MangaDex|온라인 정보 가져오기/);
+  assert.match(privacy, /웹에서 찾기/);
+  // 1.13.0부터 Google Drive 직접 연동이 없다(앱 ADR-0030).
+  assert.doesNotMatch(privacy, /Google Drive|Drive 백업/);
   // 1.0.0부터 Google Books 조회를 중단했다(앱 커밋 ae588ba, ADR-0024 §6).
   assert.doesNotMatch(privacy, /Google Books/);
   assert.doesNotMatch(guide, /Google\s+Books/);
