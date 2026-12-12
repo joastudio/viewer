@@ -115,8 +115,8 @@ export default function PrivacyPage() {
           <section id="crash">
             <h2>4. 오류 보고</h2>
             <p>
-              앱이 예기치 않게 종료되면 Firebase Crashlytics로 오류 보고를
-              전송합니다. 전송 범위는 다음으로 제한합니다.
+              오류 보고를 켜면 앱이 예기치 않게 종료되거나 파일을 읽는 등의
+              작업이 실패할 때 Firebase Crashlytics로 오류 정보를 보낼 수 있습니다.
             </p>
             <ul>
               <li>오류가 발생한 코드 위치(스택 트레이스)</li>
@@ -131,10 +131,30 @@ export default function PrivacyPage() {
               처리합니다.
             </p>
             <p>
-              설정의 <code>오류 보고 보내기</code>에서 언제든 끌 수 있으며,
-              끄면 이후 오류 보고를 전송하지 않습니다. 오류 보고를 꺼도 모든
-              열람 기능을 그대로 사용할 수 있습니다.
+              설정에서 <code>오류 보고 보내기</code>를 끄면 앱이 직접 기록하는
+              오류 보고를 즉시 중단합니다. 열람 기능은 그대로 사용할 수 있습니다.
+              이미 시작된 전송은 취소되지 않을 수 있습니다.
             </p>
+            <p>
+              다음 실행 때 기기에 남아 있는 미전송 보고서의 삭제를 요청합니다.
+              오류 보고를 다시 켜면 앱을 시작할 때 미전송 보고서가 없음을 확인한 뒤
+              새 오류 보고를 재개합니다. 확인에 실패하면 계속 전송을 보류합니다.
+            </p>
+            <details lang="en">
+              <summary>Error reporting preferences</summary>
+              <p>
+                Turning off <strong>Send error reports</strong> immediately stops
+                the app from recording reports directly. You can still use all
+                reading features. Transfers already in progress may continue.
+              </p>
+              <p>
+                On the next launch, the app asks Firebase Crashlytics to delete
+                unsent reports stored on your device. If you turn reporting back
+                on, the app resumes reporting new errors only after confirming
+                at startup that there are no pending reports. If the check fails,
+                sending stays on hold.
+              </p>
+            </details>
           </section>
 
           <section id="third-party">

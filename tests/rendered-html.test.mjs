@@ -109,3 +109,12 @@ test("필수 공개 자산을 포함한다", async () => {
     access(new URL("404.html", outputRoot)),
   ]);
 });
+
+test("오류 보고 중단과 재개 조건을 한글과 영어로 안내한다", async () => {
+  const privacy = (await readOutput("privacy.html")).replace(/\s+/g, " ");
+  assert.match(privacy, /다음 실행 때.*삭제를 요청합니다/);
+  assert.match(privacy, /미전송 보고서가 없음을 확인한 뒤/);
+  assert.match(privacy, /이미 시작된 전송은 취소되지 않을 수 있습니다/);
+  assert.match(privacy, /no pending reports/);
+  assert.match(privacy, /already in progress/);
+});
