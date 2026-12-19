@@ -118,3 +118,12 @@ test("오류 보고 중단과 재개 조건을 한글과 영어로 안내한다"
   assert.match(privacy, /no pending reports/);
   assert.match(privacy, /already in progress/);
 });
+
+// 얼굴 영상은 기기 밖으로 나가지 않지만 ML Kit 가 진단·사용 분석용 식별자를 보낼 수 있다(앱 런북 §10.4).
+test("얼굴 인식을 켰을 때의 ML Kit 수집을 한글과 영어로 안내한다", async () => {
+  const privacy = (await readOutput("privacy.html")).replace(/\s+/g, " ");
+  assert.match(privacy, /Google ML Kit\(얼굴 인식을 켠 경우\)/);
+  assert.match(privacy, /설치 식별자와 기기·앱 정보를 Google에 보낼 수 있습니다/);
+  assert.match(privacy, /Google ML Kit \(when face controls are enabled\)/);
+  assert.match(privacy, /installation identifier and device and app information to Google/);
+});

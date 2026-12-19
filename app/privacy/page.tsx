@@ -161,10 +161,24 @@ export default function PrivacyPage() {
             <h2>5. 제3자 서비스</h2>
             <ul>
               <li>Firebase Crashlytics(오류 보고를 켠 경우)</li>
+              <li>
+                Google ML Kit(얼굴 인식을 켠 경우): 얼굴 영상은 기기에서만
+                처리합니다. 다만 ML Kit가 진단과 사용 분석을 위해 설치
+                식별자와 기기·앱 정보를 Google에 보낼 수 있습니다.
+              </li>
               <li>사용자가 선택한 파일·폴더를 제공하는 앱(Android DocumentsProvider)</li>
               <li>기기에 설치된 TTS 엔진</li>
             </ul>
             <p>각 서비스의 데이터 처리에는 해당 제공자의 정책이 함께 적용됩니다.</p>
+            <details lang="en">
+              <summary>Face controls and Google ML Kit</summary>
+              <p>
+                Google ML Kit (when face controls are enabled): camera frames are
+                processed only on your device. However, ML Kit may send an
+                installation identifier and device and app information to Google
+                for diagnostics and usage analytics.
+              </p>
+            </details>
           </section>
 
           <section id="retention">
